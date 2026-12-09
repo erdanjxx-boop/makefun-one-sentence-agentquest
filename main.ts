@@ -3,6 +3,7 @@
 // The idea: reward a 7-day check-in streak with a limited-edition badge
 // frame, and reward both sides of an invite when the invitee mints a first
 // badge — one concrete loop tying check-ins to badge mints.
+// The sentence must stay within the 1-240 character limit, UTF-8, non-blank.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
